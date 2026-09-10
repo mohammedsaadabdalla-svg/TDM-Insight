@@ -4911,20 +4911,37 @@
             "outputFile": "com.example.tdminsight.app-debug-49:/values_values.arsc.flat",
             "map": [
                 {
-                    "source": "C:\\Users\\LaptopLoanProgramme1\\test\\CalculatorApp\\app\\src\\main\\res\\values\\themes.xml",
+                    "source": "C:\\Users\\LaptopLoanProgramme1\\Desktop\\TDM_Insight_FullProject\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "2,7,5,6,4,8,9,3",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,299,197,247,139,351,400,97",
+                        "endColumns": "41,51,49,51,57,48,51,41",
+                        "endOffsets": "92,346,242,294,192,395,447,134"
+                    },
+                    "to": {
+                        "startLines": "5,6,7,8,9,14,15,16",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "370,412,464,514,566,887,936,988",
+                        "endColumns": "41,51,49,51,57,48,51,41",
+                        "endOffsets": "407,459,509,561,619,931,983,1025"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\LaptopLoanProgramme1\\Desktop\\TDM_Insight_FullProject\\app\\src\\main\\res\\values\\strings.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
                         "startOffsets": "55",
-                        "endColumns": "87",
-                        "endOffsets": "138"
+                        "endColumns": "48",
+                        "endOffsets": "99"
                     },
                     "to": {
-                        "startLines": "217",
+                        "startLines": "108",
                         "startColumns": "4",
-                        "startOffsets": "13720",
-                        "endColumns": "86",
-                        "endOffsets": "13802"
+                        "startOffsets": "6470",
+                        "endColumns": "48",
+                        "endOffsets": "6514"
                     }
                 },
                 {
@@ -4998,23 +5015,6 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\LaptopLoanProgramme1\\test\\CalculatorApp\\app\\src\\main\\res\\values\\strings.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "48",
-                        "endOffsets": "99"
-                    },
-                    "to": {
-                        "startLines": "108",
-                        "startColumns": "4",
-                        "startOffsets": "6470",
-                        "endColumns": "48",
-                        "endOffsets": "6514"
-                    }
-                },
-                {
                     "source": "C:\\Users\\LaptopLoanProgramme1\\.gradle\\caches\\8.11.1\\transforms\\c05c95042f78f44a9d3095239047b936\\transformed\\savedstate-1.2.1\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2",
@@ -5051,20 +5051,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\LaptopLoanProgramme1\\test\\CalculatorApp\\app\\src\\main\\res\\values\\colors.xml",
+                    "source": "C:\\Users\\LaptopLoanProgramme1\\Desktop\\TDM_Insight_FullProject\\app\\src\\main\\res\\values\\themes.xml",
                     "from": {
-                        "startLines": "2,7,5,6,4,8,9,3",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,299,197,247,139,351,400,97",
-                        "endColumns": "41,51,49,51,57,48,51,41",
-                        "endOffsets": "92,346,242,294,192,395,447,134"
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "87",
+                        "endOffsets": "138"
                     },
                     "to": {
-                        "startLines": "5,6,7,8,9,14,15,16",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "370,412,464,514,566,887,936,988",
-                        "endColumns": "41,51,49,51,57,48,51,41",
-                        "endOffsets": "407,459,509,561,619,931,983,1025"
+                        "startLines": "217",
+                        "startColumns": "4",
+                        "startOffsets": "13720",
+                        "endColumns": "86",
+                        "endOffsets": "13802"
                     }
                 },
                 {

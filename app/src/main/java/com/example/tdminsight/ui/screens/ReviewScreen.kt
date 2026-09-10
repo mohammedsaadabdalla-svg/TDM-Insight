@@ -5,8 +5,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.tdminsight.data.model.CalculationInput
@@ -72,6 +74,35 @@ fun ReviewScreen(
                     Text("Infusion Duration: ${input.infusionDuration} hours")
                     input.preDoseConcentration?.let { Text("Pre-dose: $it mg/L") }
                     input.postDoseConcentration?.let { Text("Post-dose: $it mg/L") }
+                }
+            }
+
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
+            ) {
+                Row(
+                    modifier = Modifier.padding(12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Icon(
+                        Icons.Filled.Info,
+                        contentDescription = "Target Info",
+                        tint = MaterialTheme.colorScheme.onPrimaryContainer
+                    )
+                    Column {
+                        Text(
+                            "Target AUC₂₄: 400–600 mg·h/L",
+                            style = MaterialTheme.typography.titleSmall,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
+                        )
+                        Text(
+                            "Result will show if target is met",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
+                        )
+                    }
                 }
             }
 

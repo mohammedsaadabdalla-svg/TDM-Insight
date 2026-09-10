@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.tdminsight.validation.InputValidatorTest" tests="33" skipped="0" failures="0" errors="0" timestamp="2026-09-09T17:00:00" hostname="DESKTOP-06RGHER" time="0.02">
+  <properties/>
+  <testcase name="Negative age is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.004"/>
+  <testcase name="Zero SCR is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Infusion exactly equal to interval is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="PRE_POST workflow missing only postDoseConc is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Multiple invalid fields all reported" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Zero height is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Valid POST input returns Valid" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="PRE_POST workflow requires both concentrations" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Zero interval is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="PRE workflow missing preDoseConc is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Infusion duration equal to interval is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Dose above 5000 is a warning" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Negative weight is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="POST workflow zero postDoseConc is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Age above 120 is a warning" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Zero age is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Negative dose is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Zero dose is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Provided dose start time has no validation issue" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.003"/>
+  <testcase name="Zero infusion duration is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Weight above 300 is a warning" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Missing dose start time is a warning not an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Infusion duration greater than interval is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Negative SCR is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.001"/>
+  <testcase name="Zero weight is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Infusion one hour less than interval is valid" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="PRE workflow zero preDoseConc is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="SCR above 20 is a warning" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="POST workflow missing postDoseConc is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Valid PRE_POST input returns Valid" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Valid input returns Valid" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="Negative interval is an error" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <testcase name="PRE workflow high preDoseConc is a warning" classname="com.example.tdminsight.validation.InputValidatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

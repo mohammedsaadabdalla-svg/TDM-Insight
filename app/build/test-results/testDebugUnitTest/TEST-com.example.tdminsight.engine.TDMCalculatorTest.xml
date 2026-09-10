@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.tdminsight.engine.TDMCalculatorTest" tests="47" skipped="0" failures="0" errors="0" timestamp="2026-09-09T17:00:00" hostname="DESKTOP-06RGHER" time="0.119">
+  <properties/>
+  <testcase name="CrCl - young patient (age 20)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.022"/>
+  <testcase name="Clearance - normal values" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - age above 140 returns negative" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Ke - CrCl of 120 exactly" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Ke - normal CrCl" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - zero serum creatinine returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Cmin - long interval" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Cmax - zero Ke returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Full calculation - young healthy patient" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.038"/>
+  <testcase name="Full calculation - elderly female" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.003"/>
+  <testcase name="Cmax - standard inputs" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - age 140 edge case returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="HalfLife - normal Ke" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Full calculation - POST workflow uses postDoseConc for cmin" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.003"/>
+  <testcase name="Cmax - prolonged infusion (2h)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Ke - CrCl capped at 120" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.002"/>
+  <testcase name="Vd - very heavy patient" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Ke - zero CrCl" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="HalfLife - zero Ke returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Cmin - standard inputs" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Cmax - very small dose" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - female patient gets female multiplier" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="AUC - high dose exceeds target" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.003"/>
+  <testcase name="Vd - very light patient" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Ke - very low CrCl (renal failure)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Cmin - short interval" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Full calculation - PRE_POST workflow" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.003"/>
+  <testcase name="Cmax - zero infusion duration returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Cmax - very short infusion 15min" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Cmax - very long infusion (4h)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Cmax - very large dose" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="AUC - within therapeutic target" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.002"/>
+  <testcase name="AUC MIC ratio equals AUC when MIC is 1" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.002"/>
+  <testcase name="Full calculation - zero dose" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Vd - standard weight" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - standard male patient" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="HalfLife - very high Ke (fast elimination)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="CrCl - very high weight (200kg obese)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="Cmin - zero Ke returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Clearance - zero Ke" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Cmax - zero Vd returns 0" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Explanation contains required sections" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.017"/>
+  <testcase name="Full calculation - severe renal impairment" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.002"/>
+  <testcase name="HalfLife - very low Ke (slow elimination)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <testcase name="Full calculation - standard male PRE workflow" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.002"/>
+  <testcase name="CrCl - elderly patient (age 90)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.001"/>
+  <testcase name="CrCl - very low weight (20kg child-like)" classname="com.example.tdminsight.engine.TDMCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

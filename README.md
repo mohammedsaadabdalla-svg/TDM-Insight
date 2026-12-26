@@ -6,6 +6,15 @@ TDM-Insight is an Android application project (repository description: "Vancomyc
 
 This repository contains an early/student project codebase (CDE2313 context per repository description). The repository is provided as-is.
 
+## Related repository
+
+This repository and [mohammedsaadabdalla-svg/MobileAppProject](https://github.com/mohammedsaadabdalla-svg/MobileAppProject) are related **vancomycin/TDM CDE2313 student-app** repositories, but they are **separate snapshots/codebases** (not a merged history).
+
+- **MobileAppProject** is the more complete app snapshot (it includes additional `docs/` materials, a `screenshots/` folder, and an `ai/` module/log). Its default branch is `master`.
+- **TDM-Insight** (this repository) is another snapshot of the same project line and currently tracks some local/build/IDE files as-is (for example `.gradle/`, `build/`, and `local.properties`).
+
+*Documentation recommendation (non-destructive):* keep both repositories, but treat **MobileAppProject** as the fuller submission snapshot unless you decide otherwise. This README does not merge, delete, or replace either codebase.
+
 ## What this repository contains (evident from source)
 
 - A native Android app module (`app/`) built with Kotlin and Jetpack Compose.
@@ -37,6 +46,7 @@ No build or clinical validation was performed as part of this tidy pass.
 - `app/` — Android application module (source, resources, manifest, module Gradle config)
 - `gradle/` — Gradle wrapper files
 - `build.gradle.kts`, `settings.gradle.kts`, `gradle.properties` — Gradle/project configuration
+- `docs/README.md` — index of documentation in this repository
 - `docs/STRUCTURE.md` — brief factual structure notes
 - `.idea/`, `.gradle/`, `build/`, `local.properties` — IDE/Gradle/local files currently present in the repository (see note below)
 
